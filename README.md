@@ -2,17 +2,7 @@
 
 Converti attività **GPX** (o ZIP contenenti GPX) in un **GeoJSON** e visualizzale su una **mappa interattiva** tramite Streamlit e Folium.  
 Ideale per esportazioni da **Strava, Garmin, Suunto, Komoot, Wikiloc o qualsiasi dispositivo GPS**.
-
-> Utile per visualizzare statistiche personali, creare una mappa della propria attività outdoor e generare dataset unificati per analisi GIS.
-
----
-
-<p align="center">
-  <img src="examples/screenshot.png" width="650"/><br>
-  <i>Esempio di visualizzazione tracce GPX sulla mappa</i>
-</p>
-
----
+Utile per visualizzare statistiche personali, creare una mappa della propria attività outdoor e generare dataset unificati per analisi GIS.
 
 ## ✨ Funzionalità
 
@@ -66,3 +56,17 @@ streamlit run app.py
 
 Apri nel browser:
 👉 http://localhost:8501/
+
+## 🧠 Come si usa
+
+Apri l'interfaccia Streamlit
+
+Trascina file .gpx o .zip (anche multipli)
+
+Le tracce verranno parsate e mostrate sulla mappa
+
+Puoi scaricare:
+
+tracks.geojson
+
+tracks.geojson.gz (versione compressa)
