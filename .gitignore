@@ -1,0 +1,49 @@
+# ===== PYTHON =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+venv/
+env/
+
+# ===== IDE / EDITOR =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== STREAMLIT =====
+.streamlit/secrets.toml
+
+# ===== NOTEBOOK =====
+.ipynb_checkpoints/
+
+# ===== MODEL / LARGE DATA OUTPUT =====
+output/
+outputs/
+results/
+*.geojson
+*.geojson.gz
+*.zip
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# ===== CACHE / TEMP =====
+tmp/
+temp/
+*.tmp
+*.log
+
+# ===== SYSTEM =====
+.DS_Store
+Thumbs.db
+
+# ===== MAPS / HTML EXPORT =====
+*.html
